@@ -1,0 +1,2 @@
+- 기본 kanata.exe 바이너리는 관리자 권한 상승된 윈도우 (제어판 등) 에서 실행하려 아래 링크를 참고하자
+- [[https://github.com/jtroo/kanata/tree/main/EnableUIAccess]]
